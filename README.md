@@ -129,6 +129,7 @@ Educational resources and references for iOS developers.
 - [Hacking with Swift](https://www.hackingwithswift.com/) — Tutorials and projects for learning Swift.
 - [Ray Wenderlich (Kodeco)](https://www.kodeco.com/) — Comprehensive learning platform for iOS development.
 - [iOS Dev Weekly](https://iosdevweekly.com/) — Weekly newsletter for iOS developers.
+- [visionOS.fan](https://visionos.fan/) — Weekly newsletter covering visionOS and Apple Vision Pro updates, apps, and open-source tools.
 
 ## Related Awesome Lists
 
