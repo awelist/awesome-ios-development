@@ -1,27 +1,27 @@
-# Awesome iOS Development [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome iOS Development
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of tools, frameworks, libraries, and resources for iOS development — covering Swift, SwiftUI, architecture, testing, performance, and deployment.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-- [Languages & Core Tools](#languages--core-tools)
+## Table of Contents
+
+- [Languages & Core Tools](#languages-core-tools)
 - [UI Frameworks](#ui-frameworks)
-- [Architecture & Patterns](#architecture--patterns)
+- [Architecture & Patterns](#architecture-patterns)
 - [Networking](#networking)
 - [Data Persistence](#data-persistence)
 - [Dependency Management](#dependency-management)
 - [Testing](#testing)
-- [CI/CD & Distribution](#cicd--distribution)
-- [Performance & Debugging](#performance--debugging)
+- [CI/CD & Distribution](#cicd-distribution)
+- [Performance & Debugging](#performance-debugging)
 - [Security](#security)
-- [Learning & Resources](#learning--resources)
+- [Learning & Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of tools, frameworks, libraries, and resources for iOS development — covering Swift, SwiftUI, architecture, testing, performance, and deployment.
 
 ## Languages & Core Tools
 
@@ -52,7 +52,6 @@ Approaches for structuring scalable and maintainable iOS applications.
 - VIPER — Modular architecture for large-scale applications.
 - Clean Architecture — Layered architecture for maintainability and testability.
 - The Composable Architecture (TCA) — Predictable state management system for Swift applications.
-
 
 ## Networking
 
@@ -135,7 +134,7 @@ Educational resources and references for iOS developers.
 - [Awesome Mobile Development](https://github.com/awelist/awesome-mobile-development) — Tools and frameworks for mobile apps.
 - [Awesome UI Components](https://github.com/awelist/awesome-ui-components) — UI libraries and frameworks.
 - [Awesome DevOps](https://github.com/awelist/awesome-devops) — DevOps tools and practices.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
